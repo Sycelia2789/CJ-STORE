@@ -6,6 +6,7 @@
     <title>Politique de confidentialité — CJ Store</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tailwind.css">
+    <link rel="icon" type="image/svg+xml" href="Assets%20/Logo-favicon.svg" sizes="42x42">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 </head>
@@ -93,22 +94,71 @@
     <footer class="site-footer">
         <div class="site-footer-inner">
             <div class="site-footer-brand">
-                <a class="site-footer-logo" href="cj-store-site.html">CJ STORE</a>
+                <a class="site-footer-logo" href="cj-store-site.html" aria-label="CJ Store, retour à l’accueil">CJ STORE</a>
                 <p>Équipement, visibilité et accompagnement pour les barbershops et les professionnels.</p>
             </div>
+            <nav class="site-footer-nav" aria-label="Navigation de pied de page">
+                <h2>Découvrir</h2>
+                <a href="cj-store-site.html#produits">Nos univers</a>
+                <a href="cj-store-site.html#catalogue">Catalogue</a>
+                <a href="cj-store-site.html#offres">Nos packs</a>
+            </nav>
             <div class="site-footer-contact">
                 <h2>Un projet ?</h2>
                 <p>Parlons de vos besoins et de vos disponibilités.</p>
                 <a class="site-footer-cta" href="demande-de-devis.html">Demander un devis <span aria-hidden="true">↗</span></a>
             </div>
         </div>
+        <div class="site-footer-wordmark" aria-hidden="true">CJ STORE</div>
         <div class="site-footer-bottom">
             <span>© 2026 CJ Store</span>
-            <nav class="site-footer-legal" aria-label="Liens légaux">
+            <nav class="site-footer-legal" aria-label="Liens légaux et navigation">
                 <a href="mentions-legales.html">Mentions légales</a>
                 <a href="politique-confidentialite.html" aria-current="page">Politique de confidentialité</a>
+                <a href="cj-store-site.html#accueil" class="back-to-top">Retour en haut ↑</a>
             </nav>
         </div>
-    </footer>
+        <style>
+            .site-footer-wordmark {
+                width: 100%;
+                margin-top: 40px;
+                color: transparent;
+                font-size: clamp(4rem, 17vw, 15rem);
+                font-weight: 900;
+                letter-spacing: -0.08em;
+                line-height: 0.8;
+                text-align: center;
+                white-space: nowrap;
+                background: linear-gradient(90deg, #614721 0%, #c79954 100%);
+                -webkit-background-clip: text;
+                background-clip: text;
+                opacity: .7;
+            }
+            .site-footer-nav a,
+            .site-footer-bottom a,
+            .site-footer-logo,
+            .site-footer-cta {
+                transition: color .2s ease, opacity .2s ease;
+            }
+            .site-footer-nav a:hover,
+            .site-footer-bottom a:hover,
+            .site-footer-logo:hover,
+            .site-footer-cta:hover {
+                color: #f2be71;
+                opacity: .88;
+            }
+            .site-footer-nav a:focus-visible,
+            .site-footer-bottom a:focus-visible,
+            .site-footer-logo:focus-visible,
+            .site-footer-cta:focus-visible {
+                outline: 2px solid currentColor;
+                outline-offset: 4px;
+                border-radius: 3px;
+            }
+            @media (max-width: 700px) {
+                .site-footer-wordmark { font-size: clamp(3rem, 16vw, 7rem); }
+            }
+        </style>
+    </footer>ter>
 </body>
 </html>
