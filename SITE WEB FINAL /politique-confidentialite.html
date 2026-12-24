@@ -3,12 +3,220 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#211710">
     <title>Politique de confidentialité — CJ Store</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="tailwind.css">
     <link rel="icon" type="image/svg+xml" href="Assets%20/Logo-favicon.svg" sizes="42x42">
     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        .privacy-page {
+            width: min(1080px, calc(100% - 40px));
+            margin: 0 auto;
+            padding: clamp(48px, 8vw, 96px) 0 88px;
+            color: #ece7e0;
+        }
+
+        .privacy-intro {
+            max-width: 760px;
+            margin: 0 auto 36px;
+            text-align: center;
+        }
+
+        .privacy-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            margin: 0 0 18px;
+            color: #d3aa72;
+            font: 600 12px/1.4 "Work Sans", sans-serif;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .privacy-eyebrow::before {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #d3aa72;
+            content: "";
+        }
+
+        .privacy-intro h1 {
+            margin: 0;
+            color: #f6f1eb;
+            font: 700 clamp(38px, 7vw, 64px)/1.05 "Syne", sans-serif;
+            letter-spacing: -0.045em;
+        }
+
+        .privacy-lead {
+            max-width: 610px;
+            margin: 20px auto 0;
+            color: #c9bfb4;
+            font: 400 17px/1.7 "Work Sans", sans-serif;
+        }
+
+        .privacy-updated {
+            display: inline-block;
+            margin: 24px 0 0;
+            padding: 9px 14px;
+            border: 1px solid rgba(211, 170, 114, 0.28);
+            border-radius: 999px;
+            background: rgba(167, 124, 67, 0.1);
+            color: #e2c79f;
+            font: 500 13px/1.4 "Work Sans", sans-serif;
+        }
+
+        .privacy-contents {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 10px;
+            margin: 0 0 18px;
+            padding: 18px;
+            border: 1px solid rgba(211, 170, 114, 0.2);
+            border-radius: 20px;
+            background: linear-gradient(145deg, rgba(58, 42, 32, 0.88), rgba(39, 27, 19, 0.94));
+        }
+
+        .privacy-contents a {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            min-height: 42px;
+            padding: 8px 10px;
+            border-radius: 10px;
+            color: #e5ddd3;
+            font: 500 13px/1.4 "Work Sans", sans-serif;
+            text-decoration: none;
+            transition: background-color 160ms ease, color 160ms ease;
+        }
+
+        .privacy-contents a:hover {
+            background: rgba(211, 170, 114, 0.12);
+            color: #f2c98e;
+        }
+
+        .privacy-contents a:focus-visible,
+        .privacy-section a:focus-visible {
+            outline: 2px solid #d3aa72;
+            outline-offset: 3px;
+        }
+
+        .privacy-contents span {
+            color: #d3aa72;
+            font: 600 11px/1 "Work Sans", sans-serif;
+        }
+
+        .privacy-sections {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .privacy-section {
+            scroll-margin-top: 24px;
+            padding: 25px 26px;
+            border: 1px solid rgba(211, 170, 114, 0.17);
+            border-radius: 18px;
+            background: rgba(46, 33, 24, 0.82);
+        }
+
+        .privacy-section h2 {
+            display: flex;
+            align-items: baseline;
+            gap: 11px;
+            margin: 0 0 12px;
+            color: #f4ede4;
+            font: 600 20px/1.35 "Syne", sans-serif;
+        }
+
+        .privacy-section h2 span {
+            color: #d3aa72;
+            font: 600 12px/1 "Work Sans", sans-serif;
+            letter-spacing: 0.05em;
+        }
+
+        .privacy-section p,
+        .privacy-section li {
+            color: #cfc5ba;
+            font: 400 14px/1.75 "Work Sans", sans-serif;
+        }
+
+        .privacy-section p {
+            margin: 0 0 10px;
+        }
+
+        .privacy-section p:last-child {
+            margin-bottom: 0;
+        }
+
+        .privacy-section ul {
+            display: grid;
+            gap: 5px;
+            margin: 10px 0 0;
+            padding-left: 19px;
+        }
+
+        .privacy-section li::marker {
+            color: #d3aa72;
+        }
+
+        .privacy-section a {
+            color: #e2c79f;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+
+        @media (max-width: 800px) {
+            .privacy-contents {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .privacy-page {
+                width: min(100% - 28px, 520px);
+                padding-top: 48px;
+            }
+
+            .privacy-intro {
+                margin-bottom: 28px;
+                text-align: left;
+            }
+
+            .privacy-lead {
+                margin-left: 0;
+                font-size: 15px;
+            }
+
+            .privacy-contents {
+                gap: 4px;
+                padding: 12px;
+                border-radius: 16px;
+            }
+
+            .privacy-contents a {
+                padding: 8px 5px;
+                font-size: 12px;
+            }
+
+            .privacy-sections {
+                grid-template-columns: 1fr;
+                gap: 10px;
+            }
+
+            .privacy-section {
+                padding: 21px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .privacy-contents a {
+                transition: none;
+            }
+        }
+    </style>
 </head>
 <body>
     <header class="site-header" id="accueil">
@@ -24,71 +232,80 @@
         <a class="professional-link" href="demande-de-devis.html">Demander un devis <span aria-hidden="true">↗</span></a>
     </header>
 
-    <main class="legal-notice">
-        <style>
-            .legal-notice {
-                max-width: 800px;
-                margin: 0 auto;
-                padding: 4rem 2rem;
-                line-height: 1.7;
-            }
-            .legal-notice h1,
-            .legal-notice h2 {
-                font-family: 'Syne', sans-serif;
-                color: #ecebe9;
-                margin-top: 2rem;
-            }
-            .legal-notice p,
-            .legal-notice li {
-                color: #e1dfdc;
-                font-family: 'Work Sans', sans-serif;
-            }
-            .legal-notice a {
-                color: #dbcba1;
-                text-decoration: underline;
-            }
-        </style>
+    <main class="privacy-page">
+        <div class="privacy-intro">
+            <p class="privacy-eyebrow">Transparence et confiance</p>
+            <h1>Politique de confidentialité</h1>
+            <p class="privacy-lead">Découvrez quelles données nous utilisons, pourquoi nous en avons besoin et comment vous gardez le contrôle.</p>
+            <p class="privacy-updated">Dernière mise à jour : 24 décembre 2026</p>
+        </div>
 
-        <h1>Politique de confidentialité</h1>
-        <p>Dernière mise à jour : 24 décembre 2026</p>
+        <nav class="privacy-contents" aria-label="Sommaire de la politique de confidentialité">
+            <a href="#responsable"><span>01</span> Responsable</a>
+            <a href="#donnees"><span>02</span> Données collectées</a>
+            <a href="#utilisation"><span>03</span> Utilisation</a>
+            <a href="#destinataires"><span>04</span> Destinataires</a>
+            <a href="#conservation"><span>05</span> Conservation</a>
+            <a href="#droits"><span>06</span> Vos droits</a>
+            <a href="#securite"><span>07</span> Sécurité</a>
+            <a href="#cookies"><span>08</span> Cookies</a>
+            <a href="#modifications"><span>09</span> Modifications</a>
+        </nav>
 
-        <h2>1. Responsable du traitement</h2>
-        <p>CJ Store est responsable du traitement des données personnelles collectées via ce site.</p>
-        <p>Pour toute question relative à vos données personnelles : <a href="mailto:contact@cj-store.fr">contact@cj-store.fr</a>.</p>
+        <div class="privacy-sections">
+            <section class="privacy-section" id="responsable">
+                <h2><span>01</span> Responsable du traitement</h2>
+                <p>CJ Store est responsable du traitement des données personnelles collectées via ce site.</p>
+                <p>Pour toute question relative à vos données personnelles : <a href="mailto:contact@cj-store.fr">contact@cj-store.fr</a>.</p>
+            </section>
 
-        <h2>2. Données collectées</h2>
-        <p>Lorsque vous remplissez le formulaire de demande de devis ou de rendez-vous, CJ Store peut collecter les informations suivantes :</p>
-        <ul>
-            <li>nom ou raison sociale ;</li>
-            <li>adresse électronique ;</li>
-            <li>demande sélectionnée, date et heure souhaitées ;</li>
-            <li>disponibilités et informations utiles communiquées dans les précisions.</li>
-        </ul>
+            <section class="privacy-section" id="donnees">
+                <h2><span>02</span> Données collectées</h2>
+                <p>Lorsque vous remplissez le formulaire de demande de devis ou de rendez-vous, CJ Store peut collecter :</p>
+                <ul>
+                    <li>votre nom ou raison sociale et votre adresse électronique ;</li>
+                    <li>la demande sélectionnée, les date et heure souhaitées ;</li>
+                    <li>vos disponibilités et les informations utiles que vous communiquez.</li>
+                </ul>
+            </section>
 
-        <h2>3. Finalités et base juridique</h2>
-        <p>Les données sont utilisées uniquement pour répondre à votre demande, établir un devis, organiser un échange et assurer le suivi commercial. Le traitement repose sur votre consentement, les mesures précontractuelles demandées et l’intérêt légitime de CJ Store à gérer ses relations professionnelles.</p>
+            <section class="privacy-section" id="utilisation">
+                <h2><span>03</span> Finalités et base juridique</h2>
+                <p>Les données sont utilisées pour répondre à votre demande, établir un devis, organiser un échange et assurer le suivi commercial. Le traitement repose sur votre consentement, les mesures précontractuelles demandées et l’intérêt légitime de CJ Store à gérer ses relations professionnelles.</p>
+                <p>Le formulaire ouvre actuellement votre application de messagerie pour transmettre les informations à CJ Store. Le site ne les enregistre pas dans une base de données : elles sont traitées après l’ouverture et l’envoi du courriel.</p>
+            </section>
 
-        <h2>4. Utilisation du formulaire</h2>
-        <p>Le formulaire ouvre actuellement l’application de messagerie de l’utilisateur afin de transmettre les informations à CJ Store. Les données saisies ne sont pas enregistrées dans une base de données par ce site. Elles sont traitées uniquement après ouverture et envoi du courriel.</p>
+            <section class="privacy-section" id="destinataires">
+                <h2><span>04</span> Destinataires</h2>
+                <p>Les données sont destinées exclusivement à CJ Store. Elles ne sont ni vendues ni louées à des tiers. Elles peuvent être transmises à un prestataire technique lorsque cela est nécessaire au fonctionnement du service, dans le respect de ses obligations de confidentialité.</p>
+            </section>
 
-        <h2>5. Destinataires</h2>
-        <p>Les données sont destinées exclusivement à CJ Store. Elles ne sont ni vendues ni louées à des tiers. Elles peuvent toutefois être transmises à un prestataire technique lorsque cela est nécessaire au fonctionnement du service, dans le respect de ses obligations de confidentialité.</p>
+            <section class="privacy-section" id="conservation">
+                <h2><span>05</span> Durée de conservation</h2>
+                <p>Les données relatives à une demande commerciale sont conservées pendant la durée nécessaire à son traitement, puis archivées uniquement si une obligation légale ou une sécurité juridique l’exige. Vous pouvez demander leur suppression anticipée, sous réserve des obligations légales applicables.</p>
+            </section>
 
-        <h2>6. Durée de conservation</h2>
-        <p>Les données relatives à une demande commerciale sont conservées pendant une durée limitée nécessaire au traitement de la demande, puis archivées uniquement si une obligation légale ou une sécurité juridique l’exige. L’utilisateur peut demander une suppression anticipée sous réserve des obligations légales applicables.</p>
+            <section class="privacy-section" id="droits">
+                <h2><span>06</span> Vos droits</h2>
+                <p>Conformément au Règlement général sur la protection des données, vous disposez de droits d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité. Pour les exercer, écrivez à <a href="mailto:contact@cj-store.fr">contact@cj-store.fr</a>.</p>
+                <p>Vous pouvez également introduire une réclamation auprès de la CNIL : <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>.</p>
+            </section>
 
-        <h2>7. Vos droits</h2>
-        <p>Conformément au Règlement général sur la protection des données, vous disposez des droits d’accès, de rectification, d’effacement, d’opposition, de limitation et de portabilité de vos données. Vous pouvez exercer ces droits en écrivant à <a href="mailto:contact@cj-store.fr">contact@cj-store.fr</a>.</p>
-        <p>Vous pouvez également introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL) : <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">www.cnil.fr</a>.</p>
+            <section class="privacy-section" id="securite">
+                <h2><span>07</span> Sécurité</h2>
+                <p>CJ Store met en œuvre des mesures techniques et organisationnelles raisonnables pour protéger les données personnelles contre l’accès non autorisé, la perte, la modification ou la divulgation.</p>
+            </section>
 
-        <h2>8. Sécurité</h2>
-        <p>CJ Store met en œuvre des mesures techniques et organisationnelles raisonnables pour protéger les données personnelles contre l’accès non autorisé, la perte, la modification ou la divulgation.</p>
+            <section class="privacy-section" id="cookies">
+                <h2><span>08</span> Cookies et traceurs</h2>
+                <p>Ce site ne dépose actuellement pas de cookies publicitaires ou de mesure d’audience. Les services externes intégrés au site peuvent toutefois appliquer leurs propres conditions techniques et politiques de confidentialité.</p>
+            </section>
 
-        <h2>9. Cookies et traceurs</h2>
-        <p>Ce site ne dépose pas actuellement de cookies publicitaires ou de mesure d’audience. Les services externes intégrés au site peuvent toutefois appliquer leurs propres conditions techniques et politiques de confidentialité.</p>
-
-        <h2>10. Modification de cette politique</h2>
-        <p>CJ Store peut mettre à jour cette politique afin de refléter les évolutions du site ou de la réglementation. La date de mise à jour est indiquée en haut de cette page.</p>
+            <section class="privacy-section" id="modifications">
+                <h2><span>09</span> Mise à jour de cette politique</h2>
+                <p>CJ Store peut mettre à jour cette politique pour refléter les évolutions du site ou de la réglementation. La date de mise à jour est indiquée en haut de cette page.</p>
+            </section>
+        </div>
     </main>
 </body>
 </html>
