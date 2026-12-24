@@ -1,7 +1,7 @@
 # CJ STORE — site vitrine B2B
 
 <img width="3416" height="1954" alt="image" src="https://github.com/user-attachments/assets/b72ee368-495a-444f-802b-f91a357ad066" />
-
+[Voir le site CJ STORE](https://sycelia2789.github.io/CJ-STORE/)
 
 Site web de présentation de CJ STORE, destiné aux barbershops, salons indépendants et professionnels qui souhaitent s’équiper et développer leur activité.
 
