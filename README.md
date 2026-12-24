@@ -1,6 +1,7 @@
 # CJ STORE — site vitrine B2B
 
-![Capture de la page d’accueil CJ STORE](SITE%20WEB%20FINAL%20/Assets%20/cover-readme.png)
+<img width="3416" height="1954" alt="image" src="https://github.com/user-attachments/assets/b72ee368-495a-444f-802b-f91a357ad066" />
+
 
 Site web de présentation de CJ STORE, destiné aux barbershops, salons indépendants et professionnels qui souhaitent s’équiper et développer leur activité.
 
