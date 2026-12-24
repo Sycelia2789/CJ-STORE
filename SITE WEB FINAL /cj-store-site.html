@@ -5,23 +5,428 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CJ STORE — L’excellence pour votre salon, la vision pour votre business</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="tailwind.css">
+     <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="Assets%20/Logo-favicon.svg" sizes="42x42">
 </head>
 <body>
     <div class="announcement-bar" role="note">
         <p class="announcement-message"><strong>BUSINESS. BEAUTY. BARBER.</strong><span>Un partenaire, toutes vos ambitions.</span></p>
-        <a class="announcement-link" href="#solutions">Solutions professionnelles <span aria-hidden="true">↗</span></a>
+        <a class="announcement-link" href="#offres">Solutions professionnelles <span aria-hidden="true">↗</span></a>
     </div>
 
     <header class="site-header" id="accueil">
-        <a class="brand" href="#accueil" aria-label="CJ Store, accueil">CJ<span>STORE</span></a>
-        <nav class="main-navigation" aria-label="Navigation principale">
-            <a href="#accueil">Accueil</a>
-            <a href="#produits">Nos univers </a>
-            <a href="#marques">Marketing</a>
-            <a href="#contact">Services</a>
-            <a href="#contact">Contact</a>
+   
+        <a class="brand" href="#accueil" aria-label="CJ Store, accueil">
+            <img src="Assets /Logo-final copie.svg" alt="CJ Store" width="505" height="34">
+        </a>
+      
+        <nav class="main-navigation" id="main-navigation" aria-label="Navigation principale">
+            <a href="#accueil"><span>Accueil</span></a>
+            <a href="#produits"><span>Produits</span></a>
+            <a href="#catalogue" data-catalogue-filter="Marketing"><span>Marketing</span></a>
+            <a href="#offres"><span>Tarifs</span></a>
+            <a href="#catalogue" data-catalogue-filter="Services"><span>Services</span></a>
+            <a href="demande-de-devis.html"><span>Contact</span></a>
         </nav>
-        <a class="professional-link" href="#contact">DEVIS <span aria-hidden="true">↗</span></a>
+        <a class="professional-link" href="demande-de-devis.html">Demander un devis <span aria-hidden="true">↗</span></a>
+           <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="main-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
     </header>
+    <main class="wrapper-content w-full">
+    <!-- 1. Section hero -->
+    <section id="hero" class="hero-section bg-light-surface-container-lowest border border-light-outline-variant">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-page-margin py-12 sm:py-14 lg:grid-cols-2 lg:gap-16 lg:py-20">
+        <div class="flex flex-col gap-7">
+          <div class="inline-flex items-center gap-3.5 self-start rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-1">
+            <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">BARBERSHOP &amp; ACCOMPAGNEMENT B2B</span>
+          </div>
+
+          <h3 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-sans text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Équipez votre barbershop et structurez votre croissance.</h3>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">CJ Store accompagne les barbershops, salons indépendants et dirigeants de PME : mobilier &amp; matériel pro, supports marketing et pilotage d&#39;entreprise sur devis sous 24 heures.</p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#catalogue" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-s">Explorer nos produits</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <a href="demande-de-devis.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface-container text-light-on-surface px-5 py-3 font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-s font-size: var(--text-xs)">Parler à un conseiller</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 gap-4 border-t border-light-outline-variant pt-6 sm:grid-cols-3 sm:gap-6">
+            <div>
+              <div class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">+320</div>
+              <div class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Barbershops &amp; PME suivis</div>
+            </div>
+            <div>
+              <div class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">24 h</div>
+              <div class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Délai moyen de devis</div>
+            </div>
+            <div>
+              <div class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">3 pôles</div>
+              <div class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">De la création au suivi</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="salon-showcase rounded-2xl border border-light-outline-variant bg-light-surface-container-low shadow-xl shadow-black/20">
+            <img
+              src="https://images.unsplash.com/photo-1536520843734-bfb7a8a3ebcf?q=80&w=2670&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Intérieur de barbershop moderne équipé par CJ Store avec fauteuils professionnels et postes miroirs"
+              class="h-80 w-full rounded-2xl object-cover sm:h-96 lg:h-130">
+            <button class="salon-hotspot hotspot-mirror" type="button" aria-label="Découvrir le poste de coiffage" aria-expanded="false" aria-controls="detail-mirror">
+              <span class="hotspot-number" aria-hidden="true">1</span>
+              <span class="hotspot-card" id="detail-mirror" aria-hidden="true"><strong>Poste de coiffage</strong><small>Miroir et rangement pensés pour le quotidien.</small></span>
+            </button>
+            <button class="salon-hotspot hotspot-chair" type="button" aria-label="Découvrir le fauteuil barber" aria-expanded="false" aria-controls="detail-chair">
+              <span class="hotspot-number" aria-hidden="true">2</span>
+              <span class="hotspot-card" id="detail-chair" aria-hidden="true"><strong>Fauteuil barber</strong><small>Confort et réglages adaptés aux pros.</small></span>
+            </button>
+            <button class="salon-hotspot hotspot-tools" type="button" aria-label="Découvrir les outils professionnels" aria-expanded="false" aria-controls="detail-tools">
+              <span class="hotspot-number" aria-hidden="true">3</span>
+              <span class="hotspot-card" id="detail-tools" aria-hidden="true"><strong>Outils professionnels</strong><small>Les indispensables pour équiper le salon.</small></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="produits" class="material-section">
+      <div class="catalogue-heading-container">
+        <div class="material-heading">
+          <div>
+            <span class="font-mono text-mono-sm text-light-primary">ÉQUIPEMENT PROFESSIONNEL</span>
+            <h2 class="font-sans text-headline-lg-mobile text-light-on-surface text-balance sm:text-headline-lg">Le matériel pensé pour votre salon</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            Des essentiels sélectionnés pour aménager vos postes de travail et accompagner votre quotidien.
+          </p>
+        </div>
+
+        <div class="material-grid">
+          <article class="material-card">
+            <div class="material-card-icon"><span class="material-symbols-outlined" aria-hidden="true">chair</span></div>
+            <span class="material-card-index">01 / ASSISE</span>
+            <h3 class="font-sans">Fauteuils barber</h3>
+            <p>Des fauteuils professionnels conçus pour le confort du client et les gestes précis du barbier.</p>
+            <span class="material-card-detail">Confort · Réglage · Finition</span>
+          </article>
+
+          <article class="material-card">
+            <div class="material-card-icon"><span class="material-symbols-outlined" aria-hidden="true">dresser</span></div>
+            <span class="material-card-index">02 / AMÉNAGEMENT</span>
+            <h3 class="font-sans">Postes de coiffage</h3>
+            <p>Miroirs, rangements et éclairage pour organiser un espace de travail pratique et soigné.</p>
+            <span class="material-card-detail">Miroirs · Rangements · Éclairage</span>
+          </article>
+
+          <article class="material-card">
+            <div class="material-card-icon"><span class="material-symbols-outlined" aria-hidden="true">content_cut</span></div>
+            <span class="material-card-index">03 / OUTILS</span>
+            <h3>Outils professionnels</h3>
+            <p>Tondeuses sans fil et accessoires pour compléter l’équipement de vos cabines.</p>
+            <span class="material-card-detail">Tondeuses · Kits · Accessoires</span>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="catalogue" class="catalogue-section">
+      <div class="catalogue-content mx-auto w-full size-full px-page-margin py-16 lg:py-20">
+        <div class="catalogue-heading size-lg">
+          <div>
+            <span class="font-mono text-mono-sm text-light-primary">CATALOGUE B2B</span>
+            <h2 class="font-sans text-headline-lg-mobile text-light-on-surface text-balance sm:text-headline-lg">Des solutions pour faire grandir votre activité</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant">Choisissez un univers pour afficher les offres correspondantes.</p>
+        </div>
+
+        <div class="catalogue-filters" role="group" aria-label="Filtrer les solutions par univers">
+          <button type="button" class="filter-btn" data-filter="Tous" aria-pressed="true">Tout voir <span>8</span></button>
+          <button type="button" class="filter-btn" data-filter="Matériel" aria-pressed="false">Matériel <span>3</span></button>
+          <button type="button" class="filter-btn" data-filter="Marketing" aria-pressed="false">Marketing <span>3</span></button>
+          <button type="button" class="filter-btn" data-filter="Services" aria-pressed="false">Services <span>2</span></button>
+        </div>
+
+        <p class="catalogue-result" id="catalogue-result" aria-live="polite">8 solutions affichées</p>
+
+        <div class="catalogue-grid">
+          <article class="catalogue-card" data-product-card data-category="Matériel">
+            <a class="catalogue-image-link" href="Assets/catalogue/fauteuil-barbier.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/fauteuil-barbier.jpg" alt="Fauteuil de barbier hydraulique professionnel" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MATÉRIEL</span><h3>Fauteuil barbier hydraulique pro</h3><p>Cuir synthétique noir mat, dossier inclinable et pompe hydraulique renforcée.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Matériel">
+            <a class="catalogue-image-link" href="Assets/catalogue/console-coiffage.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/console-coiffage.jpg" alt="Console de coiffage avec miroir LED" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MATÉRIEL</span><h3>Console coiffage &amp; miroir LED</h3><p>Miroir rétroéclairé, tablette en acier et prises intégrées.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Matériel">
+            <a class="catalogue-image-link" href="Assets/catalogue/tondeuses.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/tondeuses.jpg" alt="Kit de tondeuses professionnelles sans fil" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MATÉRIEL</span><h3>Kit tondeuses sans fil salon</h3><p>Tondeuse de coupe et de finition avec socle de charge double.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Marketing">
+            <a class="catalogue-image-link" href="Assets/catalogue/fidelite-marketing.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/fidelite-marketing.jpg" alt="Supports imprimés de fidélité et tarifs pour salon" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MARKETING</span><h3>Pack fidélité &amp; tarifs salon</h3><p>Cartes de fidélité, dépliants de prestations et cartes cadeaux.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Marketing">
+            <a class="catalogue-image-link" href="Assets/catalogue/enseigne-salon.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/enseigne-salon.jpg" alt="Enseigne drapeau et vitrophanie pour façade de salon" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MARKETING</span><h3>Enseigne drapeau &amp; vitrophanie</h3><p>Enseigne LED double face et lettrage de vitrine sur mesure.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Marketing">
+            <a class="catalogue-image-link" href="https://media.istockphoto.com/id/1137576250/fr/photo/outils-de-coiffeur-sur-le-fond-en-bois-vue-de-dessus-sur-la-table-en-bois-avec-des-ciseaux.webp?a=1&b=1&s=612x612&w=0&k=20&c=U17IitU2ObK9aWZn6FHR0NMfEM2qi_3KvWHk5NgsBvo=" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="https://media.istockphoto.com/id/1137576250/fr/photo/outils-de-coiffeur-sur-le-fond-en-bois-vue-de-dessus-sur-la-table-en-bois-avec-des-ciseaux.webp?a=1&b=1&s=612x612&w=0&k=20&c=U17IitU2ObK9aWZn6FHR0NMfEM2qi_3KvWHk5NgsBvo=" alt="Coffret de soins pour la barbe à proposer en salon" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">MARKETING</span><h3>Coffret revente soin barbe</h3><p>Huile à barbe, brosse et peigne personnalisés pour la revente.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Services">
+            <a class="catalogue-image-link" href="Assets/catalogue/accompagnement.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/accompagnement.jpg" alt="Accompagnement professionnel pour la création et la gestion d’un salon" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">SERVICES</span><h3>Accompagnement création &amp; gestion</h3><p>Business plan, prévisionnel de marge, statut juridique et suivi.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+          <article class="catalogue-card" data-product-card data-category="Services">
+            <a class="catalogue-image-link" href="Assets/catalogue/audit-seo.jpg" target="_blank" rel="noopener noreferrer"><img class="catalogue-card-image" src="Assets/catalogue/audit-seo.jpg" alt="Audit de référencement local et de visibilité en ligne pour un salon" loading="lazy" decoding="async"></a>
+            <div class="catalogue-card-content"><span class="catalogue-card-category">SERVICES</span><h3>Audit &amp; pack SEO local salon</h3><p>Optimisation Google Maps, prise de rendez-vous et campagnes locales.</p><span class="catalogue-card-price">Sur devis</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="offres" class="offers-section" aria-labelledby="offers-title">
+      <div class="offers-content">
+        <div class="offers-heading">
+          <div>
+            <span class="font-sans text-sans-sm text-light-primary">OFFRES PROFESSIONNELLES</span>
+            <h2 id="offers-title" class="font-sans text-headline-lg-mobile text-light-on-surface text-balance sm:text-headline-lg">Un accompagnement adapté à vos ambitions</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant via-light-on-background">Équipement, visibilité et pilotage : construisons une solution adaptée à votre salon ou à votre entreprise.</p>
+        </div>
+        <div class="offers-grid">
+          <article class="offer-card">
+            <span class="offer-kicker">01 / STARTER</span>
+            <h3>Starter</h3>
+            <p class="offer-price">49 € <span>/ mois</span></p>
+            <p>Offert dès 300 € d’achats par mois.</p>
+            <ul>
+              <li>Catalogue et prix B2B</li>
+              <li>Commandes en ligne</li>
+              <li>Livraison express</li>
+              <li>Page salon simple</li>
+            </ul>
+            <p class="offer-setup">Mise en route gratuite</p>
+            <a class="offer-cta" href="demande-de-devis.html?pack=starter">Choisir Starter <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="offer-card offer-card-featured bg-amber-400">
+            <span class="offer-recommended">Recommandé</span>
+            <span class="offer-kicker">02 / PRO</span>
+            <h3>Pro</h3>
+            <p class="offer-price">Dès 390 € <span>/ mois</span></p>
+            <p>Une présence numérique complète pour développer votre salon.</p>
+            <ul>
+              <li>Site avec réservation</li>
+              <li>Programme de fidélité</li>
+              <li>8 à 12 publications par mois sur un réseau social</li>
+              <li>Rapport mensuel</li>
+            </ul>
+            <p class="offer-setup">Mise en route : 290 €</p>
+            <a class="offer-cta" href="demande-de-devis.html?pack=pro">Choisir Pro <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="offer-card">
+            <span class="offer-kicker">03 / ÉLITE</span>
+            <h3>Élite</h3>
+            <p class="offer-price">Dès 890 € <span>/ mois</span></p>
+            <p>Un accompagnement renforcé pour accélérer votre développement.</p>
+            <ul>
+              <li>Gestion de 2 réseaux sociaux ou plus</li>
+              <li>12 à 20 publications par mois</li>
+              <li>Campagnes SMS et e-mail</li>
+              <li>Manager dédié</li>
+              <li>Formations</li>
+            </ul>
+            <p class="offer-setup">Mise en route : 490 €</p>
+            <a class="offer-cta" href="demande-de-devis.html?pack=elite">Choisir Élite <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="offers-note">Les offres Pro et Élite sont proposées à partir du tarif indiqué. Contactez-nous pour définir la formule adaptée à votre salon.</p>
+    </div>
+    </section>
+        </form>
+    </div>
+</section>
+
+</main>
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const siteHeader = document.querySelector('.site-header');
+        const mainNavigation = document.querySelector('.main-navigation');
+        const appointmentForm = document.querySelector('#appointment-form');
+        const appointmentType = document.querySelector('#appointment-type');
+        const selectedPack = new URLSearchParams(window.location.search).get('pack');
+        if (appointmentType && ['starter', 'pro', 'elite'].includes(selectedPack)) {
+            appointmentType.value = `pack-${selectedPack}`;
+        }
+
+        const appointmentDate = document.querySelector('#appointment-date');
+        if (appointmentDate) {
+            const localToday = new Date();
+            localToday.setMinutes(localToday.getMinutes() - localToday.getTimezoneOffset());
+            appointmentDate.min = localToday.toISOString().slice(0, 10);
+        }
+
+        if (appointmentForm && appointmentType) {
+            appointmentForm.addEventListener('submit', (event) => {
+                event.preventDefault();
+                const formData = new FormData(appointmentForm);
+                const selectedRequest = appointmentType.selectedOptions[0]?.textContent.trim() || formData.get('type');
+                const subject = encodeURIComponent(`Demande de rendez-vous — ${selectedRequest}`);
+                const body = encodeURIComponent(
+                    `Nom : ${formData.get('name')}\nE-mail : ${formData.get('email')}\nDemande : ${selectedRequest}\nDate souhaitée : ${formData.get('date')}\nHeure souhaitée : ${formData.get('time')}\nDisponibilités / précisions : ${formData.get('availability') || 'Non précisées'}`
+                );
+                window.location.href = `mailto:contact@cj-store.fr?subject=${subject}&body=${body}`;
+            });
+        }
+
+        menuToggle.addEventListener('click', () => {
+            const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', String(!isOpen));
+            menuToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+            siteHeader.classList.toggle('menu-open', !isOpen);
+        });
+
+        mainNavigation.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+                siteHeader.classList.remove('menu-open');
+            });
+        });
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                menuToggle.setAttribute('aria-expanded', 'false');
+                menuToggle.setAttribute('aria-label', 'Ouvrir le menu');
+                siteHeader.classList.remove('menu-open');
+            }
+        });
+
+        const salonHotspots = document.querySelectorAll('.salon-hotspot');
+
+        salonHotspots.forEach((hotspot) => {
+            hotspot.addEventListener('click', () => {
+                const shouldOpen = hotspot.getAttribute('aria-expanded') !== 'true';
+
+                salonHotspots.forEach((item) => {
+                    item.setAttribute('aria-expanded', 'false');
+                    document.getElementById(item.getAttribute('aria-controls')).setAttribute('aria-hidden', 'true');
+                });
+
+                if (shouldOpen) {
+                    hotspot.setAttribute('aria-expanded', 'true');
+                    document.getElementById(hotspot.getAttribute('aria-controls')).setAttribute('aria-hidden', 'false');
+                }
+            });
+        });
+
+        const catalogueFilters = document.querySelectorAll('.filter-btn');
+        const catalogueCards = document.querySelectorAll('[data-product-card]');
+        const catalogueResult = document.getElementById('catalogue-result');
+
+        catalogueFilters.forEach((filterButton) => {
+            filterButton.addEventListener('click', () => {
+                const selectedCategory = filterButton.dataset.filter;
+                let visibleCount = 0;
+
+                catalogueFilters.forEach((button) => {
+                    button.setAttribute('aria-pressed', String(button === filterButton));
+                });
+
+                catalogueCards.forEach((card) => {
+                    const isVisible = selectedCategory === 'Tous' || card.dataset.category === selectedCategory;
+                    card.hidden = !isVisible;
+                    if (isVisible) visibleCount += 1;
+                });
+
+                catalogueResult.textContent = `${visibleCount} solution${visibleCount === 1 ? '' : 's'} affichée${visibleCount === 1 ? '' : 's'}`;
+            });
+        });
+
+        document.querySelectorAll('[data-catalogue-filter]').forEach((link) => {
+            link.addEventListener('click', () => {
+                const category = link.dataset.catalogueFilter;
+                const filterButton = document.querySelector(`[data-filter="${category}"]`);
+                if (filterButton) filterButton.click();
+            });
+        });
+
+    </script>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <div class="site-footer-brand">
+        <a class="site-footer-logo" href="#accueil" aria-label="CJ Store, retour à l’accueil">CJ STORE</a>
+        <p>Équipement, visibilité et accompagnement pour les barbershops et les professionnels.</p>
+      </div>
+      <nav class="site-footer-nav" aria-label="Navigation de pied de page">
+        <h2>Découvrir</h2>
+        <a href="#produits">Nos univers</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#offres">Nos packs</a>
+      </nav>
+      <div class="site-footer-contact">
+        <h2>Un projet ?</h2>
+        <p>Parlons de tes besoins et de tes disponibilités.</p>
+        <a class="site-footer-cta" href="demande-de-devis.html">Demander un devis <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="site-footer-wordmark" aria-hidden="true">CJ STORE</div>
+    <div class="site-footer-bottom">
+      <span class="site-footer-copyright">© 2026 CJ Store</span>
+      <nav class="site-footer-legal" aria-label="Liens légaux et navigation">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="politique-confidentialite.html">Politique de confidentialité</a>
+        <a href="#top" class="back-to-top">Retour en haut ↑</a>
+        <style>
+          html {
+            scroll-behavior: smooth;
+          }
+        </style>
+
+      </nav>
+    </div>
+
+      <style>
+        html {
+          scroll-behavior: smooth;
+        }
+        .site-footer-wordmark {
+    margin-top: 40px;
+    color: transparent;
+    font-size: clamp(4rem, 17vw, 15rem);
+    font-weight: 900;
+    letter-spacing: -0.08em;
+    line-height: 0.8;
+    text-align: center;
+    background: linear-gradient(90deg, #614721 0%, #c79954 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    opacity: 70%;
+}
+.site-footer-wordmark {
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+      </style>
+    </div>
+  </footer>
+    <script src="scroll-effects.js"></script>
 </body>
 </html>
