@@ -1,4 +1,14 @@
 (() => {
+  const backToTopLink = document.querySelector('.back-to-top');
+  backToTopLink?.addEventListener('click', (event) => {
+    event.preventDefault();
+    window.history.replaceState(null, '', '#accueil');
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+    });
+  });
+
   const revealTargets = document.querySelectorAll(
     '.hero-section, .material-heading, .material-card, .catalogue-heading, .catalogue-card, .offers-heading, .offer-card, .client-demand .contact-content'
   );
