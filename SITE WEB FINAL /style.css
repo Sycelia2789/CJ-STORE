@@ -861,6 +861,29 @@ img {
     color: #f6f1eb;
 }
 
+.site-footer-wordmark {
+    width: 100%;
+    margin-top: 40px;
+    color: #c79954;
+    font-size: clamp(4rem, 17vw, 15rem);
+    font-weight: 900;
+    letter-spacing: -0.08em;
+    line-height: 0.8;
+    text-align: center;
+    white-space: nowrap;
+    opacity: 0.7;
+}
+
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+    .site-footer-wordmark {
+        color: transparent;
+        background: linear-gradient(90deg, #614721 0%, #c79954 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
 .scroll-reveal {
     opacity: 0;
     transform: translateY(24px);
